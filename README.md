@@ -33,6 +33,10 @@ The following **additional** features are implemented:
 ## Video Walkthrough
 
 
+https://github.com/user-attachments/assets/c2bb63cc-f7a0-48d1-9293-c8a113616f86
+
+
+
 ## Notes
 
 One challenge was handling trivia text from the API because many questions include encoded HTML characters. Another was making sure the app state stayed consistent between manual submit and timer-based auto-submit.
